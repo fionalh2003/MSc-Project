@@ -17,7 +17,7 @@ cmscan \
   --nohmmonly \
   --tblout 01-$i-rfam.tbl \
   Rfam.cm \
-  04-$i-PfamFiltered.fasta \
+  09-$i-GffCompare-lncRNA.fasta \
   > 01-$i-rfam.out
 done
 
