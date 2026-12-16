@@ -26,5 +26,5 @@ for i in 4401 A1 A4 A5 B3 C2 DAOM G1 SL1
 do
 grep -v "^#" 01-$i-rfam.tbl | awk '{print $3}' | sort | uniq > 01-$i-rfam_hits.txt
 wait
-seqkit grep -v -f 01-$i-rfam_hits.txt 04-$i-PfamFiltered.fasta > 02-$i-lncRNA-Candidates.fasta
+seqkit grep -v -f 01-$i-rfam_hits.txt 09-$i-GffCompare-lncRNA.fasta > 02-$i-lncRNA-Candidates.fasta
 done
